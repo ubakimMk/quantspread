@@ -1,55 +1,55 @@
 {
-  "aggiornato": "2026-12-05T03:15:08+00:00",
+  "aggiornato": "2026-12-12T11:39:29+00:00",
   "fonte": "CFTC Disaggregated Futures Only",
   "mercati": {
     "WTI Crude Oil": {
-      "data_report": "2026-12-01",
-      "open_interest": 1850112,
-      "speculatori_netto": 11962,
-      "speculatori_variazione": 48,
-      "commerciali_netto": 388686
+      "data_report": "2026-12-08",
+      "open_interest": 1859819,
+      "speculatori_netto": -5920,
+      "speculatori_variazione": -17882,
+      "commerciali_netto": 385449
     },
     "Gold": {
-      "data_report": "2026-12-01",
-      "open_interest": 349733,
-      "speculatori_netto": 92294,
-      "speculatori_variazione": -9117,
-      "commerciali_netto": -545
+      "data_report": "2026-12-08",
+      "open_interest": 352525,
+      "speculatori_netto": 98851,
+      "speculatori_variazione": 6557,
+      "commerciali_netto": 521
     },
     "Corn": {
-      "data_report": "2026-12-01",
-      "open_interest": 1804092,
-      "speculatori_netto": -85425,
-      "speculatori_variazione": -12588,
-      "commerciali_netto": -340793
+      "data_report": "2026-12-08",
+      "open_interest": 1804157,
+      "speculatori_netto": -113738,
+      "speculatori_variazione": -28313,
+      "commerciali_netto": -311822
     },
     "Wheat (CBOT)": {
-      "data_report": "2026-12-01",
-      "open_interest": 483359,
-      "speculatori_netto": -83919,
-      "speculatori_variazione": -1782,
-      "commerciali_netto": -4492
+      "data_report": "2026-12-08",
+      "open_interest": 512442,
+      "speculatori_netto": -76629,
+      "speculatori_variazione": 7290,
+      "commerciali_netto": -1656
     },
     "Soybeans": {
-      "data_report": "2026-12-01",
-      "open_interest": 1005401,
-      "speculatori_netto": 146347,
-      "speculatori_variazione": 18657,
-      "commerciali_netto": -233576
+      "data_report": "2026-12-08",
+      "open_interest": 998929,
+      "speculatori_netto": 133904,
+      "speculatori_variazione": -12443,
+      "commerciali_netto": -229355
     },
     "Sugar #11": {
-      "data_report": "2026-12-01",
-      "open_interest": 1126900,
-      "speculatori_netto": 162051,
-      "speculatori_variazione": 7451,
-      "commerciali_netto": -269069
+      "data_report": "2026-12-08",
+      "open_interest": 1125882,
+      "speculatori_netto": 139431,
+      "speculatori_variazione": -22620,
+      "commerciali_netto": -256295
     },
     "Lean Hogs": {
-      "data_report": "2026-12-01",
-      "open_interest": 326544,
-      "speculatori_netto": -66255,
-      "speculatori_variazione": 1307,
-      "commerciali_netto": 3037
+      "data_report": "2026-12-08",
+      "open_interest": 320188,
+      "speculatori_netto": -64477,
+      "speculatori_variazione": 1778,
+      "commerciali_netto": 2274
     }
   }
 }
